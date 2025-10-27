@@ -1,0 +1,27 @@
+{
+  "start_session": {
+    "method": "POST",
+    "url": "http://localhost:3000/v1/session/start",
+    "body": {
+      "userId": "user1"
+    }
+  },
+  "query_session": {
+    "method": "POST",
+    "url": "http://localhost:3000/v1/session/{sessionId}/query",
+    "body": {
+      "query": "What is the derivative of sin(x)?",
+      "mode": "explain"
+    }
+  },
+  "generate_quiz": {
+    "method": "POST",
+    "url": "http://localhost:3000/v1/quizzes/generate",
+    "body": {
+      "topics": [
+        "calculus"
+      ],
+      "num_questions": 3
+    }
+  }
+}
